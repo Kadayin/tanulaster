@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="hu">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mesterséges intelligencia az oktatásban</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+</head>
+
+<body><a class="skip" href="#main">Ugrás a tartalomra</a>
+    <header><a class="brand" href="#home">TANULÁSTÉR <small>Digitális pedagógia</small></a><button id="access"
+            aria-expanded="false" aria-controls="settings">Akadálymentesítés</button></header>
+    <div id="settings" hidden>
+        <h2>Megjelenítés és felolvasás</h2><label>Betűméret <select id="size">
+                <option>100</option>
+                <option>125</option>
+                <option>150</option>
+                <option>175</option>
+                <option>200</option>
+            </select> %</label><label>Színmód <select id="theme">
+                <option value="light">Világos</option>
+                <option value="dark">Sötét</option>
+                <option value="contrast">Fekete–sárga</option>
+                <option value="mono">Fehér–fekete</option>
+            </select></label><label><input type="checkbox" id="spacing"> Tágabb térközök</label><label><input
+                type="checkbox" id="readfont"> Olvasást segítő betűtípus</label><label><input type="checkbox"
+                id="links"> Linkek kiemelése</label><label><input type="checkbox" id="motion"> Mozgás
+            csökkentése</label><label>Beszédsebesség <select id="rate">
+                <option>0.75</option>
+                <option selected>1</option>
+                <option>1.25</option>
+                <option>1.5</option>
+            </select></label><label>Hang <select id="voice">
+                <option value="">Alapértelmezett magyar</option>
+            </select></label><button id="reset">Alapbeállítások</button>
+    </div>
+    <div class="layout">
+        <nav aria-label="Főmenü" id="nav"></nav>
+        <main id="main" tabindex="-1">
+            <div class="speech" aria-label="Felolvasás vezérlése"><button id="speak">▶ Felolvasás</button><button
+                    id="pause">Szünet / folytatás</button><button id="stop">Leállítás</button><span id="speechstatus"
+                    role="status"></span></div>
+            <div id="content"></div>
+        </main>
+    </div>
+    <footer>Tanulástér · Mesterséges intelligencia az oktatásban · <a href="#about">Szakmai és akadálymentesítési
+            tájékoztató</a></footer>
+</body>
+
+</html>
